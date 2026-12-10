@@ -22,6 +22,7 @@
   "nav": [
     { "label": "L'étude", "href": "/participer/" },
     { "label": "Le programme", "href": "/programme/" },
+    { "label": "L'IRM", "href": "/irm/" },
     { "label": "Pourquoi cette étude ?", "href": "/pourquoi/" },
     { "label": "Questions", "href": "/faq/" },
     { "label": "L'équipe", "href": "/equipe/" },
