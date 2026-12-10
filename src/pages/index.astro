@@ -5,6 +5,7 @@ import Facts from '../components/Facts.astro';
 import Cards from '../components/Cards.astro';
 import StudyFlow from '../components/StudyFlow.astro';
 import Icon from '../components/Icon.astro';
+import Video from '../components/Video.astro';
 
 const page = await getEntry('pages', 'accueil');
 if (!page) throw new Error('src/content/pages/accueil.md manquant');
@@ -39,6 +40,15 @@ const { Content } = await render(page);
       { icon: 'brain', title: 'Pourquoi cette étude ?', text: "Le manque de motivation, et ce que l'IRM peut nous apprendre.", href: '/pourquoi/', more: "Voir l'explication" },
       { icon: 'scan', title: "L'IRM", text: 'Comment se passe une séance, la sécurité, ce qu’il faut savoir avant de venir.', href: '/irm/', more: "Tout sur l'IRM" },
     ]} />
+  </section>
+
+  <section class="wrap study-video reveal" aria-labelledby="etude-video">
+    <div class="section-head">
+      <span class="eyebrow">En vidéo</span>
+      <h2 id="etude-video">L'étude PEPS expliquée en 2 minutes</h2>
+      <p>Cyril Petignat, psychologue et chercheur à l'Université de Genève, présente l'étude : le programme PEPS, l'IRM et comment participer.</p>
+    </div>
+    <Video src="/videos/peps-etude.mp4" poster="/videos/peps-etude.jpg" caption="Présentation de l'étude PEPS par Cyril Petignat (1 min 40)." />
   </section>
 
   <section class="band" aria-labelledby="deroulement">
@@ -123,6 +133,8 @@ const { Content } = await render(page);
 
   .intro { margin-top: clamp(2.5rem, 6vw, 4rem); }
   .intro .prose :global(p) { font-size: 1.08em; }
+
+  .study-video { margin-top: clamp(3rem, 7vw, 5rem); max-width: 880px; }
 
   .link-arrow { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 700; }
 
