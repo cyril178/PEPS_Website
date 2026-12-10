@@ -15,7 +15,7 @@ Tout le texte est dans des fichiers simples, aucun code à toucher :
 | Questions fréquentes | `src/content/faq.yaml` |
 | Équipe (rôle, présentation, motivation) | `src/content/team.yaml` |
 | Contact, n° d'éthique, menu, mode brouillon | `src/data/site.json` |
-| Vidéo de présentation | champ `video` dans `src/content/pages/pourquoi.md` |
+| Vidéo de présentation | champ `video` dans `src/content/pages/programme.mdx` ; vidéo de l'étude sur l'accueil : `src/pages/index.astro` (`public/videos/peps-etude.mp4`) |
 
 
 - **Ajouter une page** : créer `src/content/pages/ma-page.md` (même en-tête que les autres) → elle est publiée sur `/ma-page/`. L'ajouter au menu dans `site.json` si besoin.
