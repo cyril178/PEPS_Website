@@ -116,12 +116,12 @@ const sessions = Array.from({ length: 8 }, (_, i) => i + 1);
   .col { min-width: 0; display: flex; flex-direction: column; justify-content: center; gap: 0.6rem; }
 
   .step {
-    display: flex; gap: 0.75rem; align-items: flex-start; padding: 0.8rem 0.9rem;
+    display: flex; gap: 0.75rem; align-items: center; padding: 0.8rem 0.9rem;
     background: var(--surface); border-radius: var(--radius);
   }
   .step strong { display: block; color: var(--teal-deep); line-height: 1.25; }
   .step span { font-size: 0.88rem; color: var(--ink-soft); display: flex; align-items: center; gap: 0.3rem; line-height: 1.35; }
-  .ico {
+  .step .ico, .ico {
     flex: none; display: grid; place-items: center; width: 2.4rem; height: 2.4rem; border-radius: 50%;
     background: var(--paper); color: var(--teal); box-shadow: inset 0 0 0 1px var(--line);
   }
